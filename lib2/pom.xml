@@ -25,27 +25,4 @@
         </dependency>
     </dependencies>
 
-    <build>
-        <plugins>
-        <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-jar-plugin</artifactId>
-        <version>3.1.0</version>
-        <configuration>
-            <archive>
-                <manifest>
-                    <addClasspath>false</addClasspath>
-                    <addDefaultImplementationEntries>true</addDefaultImplementationEntries>
-                    <addDefaultSpecificationEntries>true</addDefaultSpecificationEntries>
-                </manifest>
-                <manifestEntries>
-                    <Build-Time>${maven.build.timestamp}</Build-Time>
-                </manifestEntries>
-            </archive>
-        </configuration>
-    </plugin>
-
-        </plugins>
-    </build>
-
 </project>
